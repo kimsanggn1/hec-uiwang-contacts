@@ -1,5 +1,5 @@
-/* 2026 생일 VIP 초대장 — 오프라인 캐시 Service Worker (build 743d24425d) */
-const CACHE = "jasim-suni-bday-743d24425d";
+/* 2026 생일 VIP 초대장 — 오프라인 캐시 Service Worker (build c5c278607c) */
+const CACHE = "jasim-suni-bday-c5c278607c";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
