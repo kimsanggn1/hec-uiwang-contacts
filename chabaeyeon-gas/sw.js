@@ -1,5 +1,5 @@
-/* 차배연 소화가스 방호구역 — 오프라인 캐시 Service Worker (build 959870c5b8) */
-const CACHE = "chabaeyeon-gas-v1-959870c5b8";
+/* 차배연 소화가스 방호구역 — 오프라인 캐시 Service Worker (build 12eee63c2e) */
+const CACHE = "chabaeyeon-gas-v1-12eee63c2e";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
