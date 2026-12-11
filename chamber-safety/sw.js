@@ -1,5 +1,5 @@
-/* 시험 챔버 소방안전 가이드 — 오프라인 캐시 Service Worker (build a856a65da7) */
-const CACHE = "chamber-safety-v1-a856a65da7";
+/* 시험 챔버 소방안전 가이드 — 오프라인 캐시 Service Worker (build 005e23c9e5) */
+const CACHE = "chamber-safety-v1-005e23c9e5";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
