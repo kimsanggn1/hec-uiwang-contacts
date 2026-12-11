@@ -1,5 +1,5 @@
-/* 12.12 White Christmas VIP 초대장 — 오프라인 캐시 Service Worker (build 797e7ee264 · one-page v2) */
-const CACHE = "misa-bday-v2-797e7ee264";
+/* 12.12 White Christmas VIP 초대장 — 오프라인 캐시 Service Worker (build 1720ea8f59 · one-page v2) */
+const CACHE = "misa-bday-v2-1720ea8f59";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
